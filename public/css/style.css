@@ -1,0 +1,505 @@
+@font-face {
+  font-family: "Northbank Forward";
+  /* هنا بنطلع من فولدر css ونروح لفولدر fonts */
+  src: url("fonts/NorthbankForward-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Northbank Forward";
+}
+
+body {
+  font-weight: 400;
+  line-height: 1.4;
+  background-color: #f6f6f6;
+}
+
+/* Welcome Message */
+
+.welcome-banner {
+  width: 100%;
+  background-color: #4b0d0d;
+  color: #ffffff;
+  text-align: center;
+  padding: 6px 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #db0007;
+  box-shadow: inset 0 -5px 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+
+.welcome-banner strong {
+  font-weight: bold;
+  color: #f1f1f1;
+  margin-left: 5px;
+  border-bottom: 1px solid #f1f1f1;
+}
+.admin-link {
+    color: #db0007;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.admin-link:hover {
+    text-decoration: underline;
+}
+
+
+/* NavBar */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  background-color: #db0007;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  padding: 10px 40px;
+}
+
+.nav .logo img {
+  width: 100px;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 40px 8px 20px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-btn {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+}
+
+header ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+
+header ul a {
+  position: relative;
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+header ul a:not(.logbtn):after {
+  content: "";
+  position: absolute;
+  top: 23px;
+  width: 0;
+  height: 2px;
+  background: #fff;
+  left: 0;
+  transition: 0.3s ease;
+}
+header ul a:hover:not(.logbtn):after {
+  content: "";
+  width: 100%;
+  height: 2px;
+}
+
+header ul .logbtn {
+  background-color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #db0007;
+  font-weight: 700;
+  transition: 0.3s ease;
+  border: 1px solid #fff;
+}
+header ul .logbtn:hover {
+  border: 1px solid #fff;
+  background-color: transparent;
+  color: #fff;
+}
+
+/* Home Section */
+
+.home .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background-color: #db0007;
+  width: 800px;
+  height: 400px;
+  margin: 50px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.home .container img {
+  position: absolute;
+  width: 40%;
+  height: 100%;
+  right: 0;
+  top: 2px;
+}
+
+.home .text {
+  width: 20%;
+  text-transform: uppercase;
+  margin-left: 40px;
+  font-family: "Northbank Forward";
+}
+
+.home .text h1 {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 30px;
+  font-size: 48px;
+}
+
+.home .text a {
+  color: red;
+  font-weight: 700;
+  background-color: #fff;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s ease;
+  border: 1px solid #fff;
+}
+
+.home .text a:hover {
+  border: 1px solid #fff;
+  background-color: transparent;
+  color: #fff;
+}
+
+.category-box {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.category-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+}
+.category-info h3 {
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.add-to-cart-btn {
+  background-color: #db0007;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.hamburger-trigger {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  margin-right: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.offcanvas {
+  width: 280px !important;
+}
+
+.offcanvas-header {
+  background-color: #db0007;
+  color: white;
+}
+
+.side-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  display: block;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.side-link:hover {
+  color: #db0007;
+}
+
+.offcanvas.show {
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+.offcanvas-body {
+  opacity: 0;
+  transition: opacity 0.6s ease-in-out;
+}
+
+.offcanvas.show .offcanvas-body {
+  opacity: 1;
+}
+
+.nav-left .logo {
+  flex-shrink: 0;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+/* Products Section */
+
+.products .title {
+  font-weight: 800;
+  text-align: center;
+  font-size: 40px;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  width: 95%;
+  margin: 40px auto;
+  overflow-x: auto;
+  padding: 20px 10px;
+}
+
+.product-item {
+  background: #fff;
+  flex: 0 0 300px;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-10px);
+}
+
+.product-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #08af24;
+  margin-top: 10px;
+}
+
+.admin-dashboard-btn {
+  background-color: #db0007;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  margin: 20px;
+}
+
+/* 
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+.welcome-card {
+    background: #1a1a1a;
+    border: 1px solid rgba(219, 0, 7, 0.2);
+    border-radius: 15px;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+}
+
+
+.welcome-card h1 {
+    color: #fff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome-card h1 span {
+    color: #db0007;
+    text-transform: capitalize;
+}
+
+
+.role-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ccc;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+
+.admin-section {
+    background: rgba(219, 0, 7, 0.05);
+    border: 2px dashed #db0007;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.admin-section h3 {
+    color: #db0007;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+.admin-section p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.admin-dashboard-btn {
+    display: block;
+    background-color: #db0007;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.admin-dashboard-btn:hover {
+    background-color: #ff0000;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(219, 0, 7, 0.4);
+} */
+
+/* قسم المستخدم العادي */
+
+
+@media (max-width: 992px) {
+  header ul {
+    display: none !important;
+  }
+
+  header {
+    padding: 10px 20px;
+  }
+
+  .search-container {
+    flex: 2;
+    margin: 0 10px;
+  }
+
+  .home .container {
+    width: 95%;
+    height: auto;
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .home .container img {
+    position: relative;
+    width: 80%;
+    right: auto;
+    top: 0;
+    margin: 0 auto 20px;
+    order: 1;
+  }
+
+  .home .text {
+    width: 100%;
+    margin-left: 0;
+    order: 2;
+  }
+
+  .home .text h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .nav .logo img {
+    width: 60px;
+  }
+
+  .search-container {
+    max-width: 160px;
+  }
+
+  .search-input {
+    font-size: 12px;
+    padding: 6px 30px 6px 15px;
+  }
+
+  .welcome-banner {
+    font-size: 11px;
+    padding: 5px;
+  }
+
+  .product-item {
+    flex: 0 0 260px;
+  }
+}

@@ -1,0 +1,177 @@
+@font-face {
+  font-family: "Northbank Forward";
+  /* هنا بنطلع من فولدر css ونروح لفولدر fonts */
+  src: url("fonts/NorthbankForward-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+}
+body {
+  background: radial-gradient(circle, #2b0000 0%, #000000 100%) !important;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  font-family: "Northbank Forward";
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  /* تقليل بسيط للمسافات لتناسب الحقول الكثيرة */
+  border-radius: 20px;
+  border: 1px solid rgba(219, 0, 7, 0.4);
+  /* برواز أحمر أوضح قليلاً */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  width: 420px;
+  /* عرض أكبر قليلاً لراحة الكتابة */
+  text-align: center;
+}
+
+.login-container h2 {
+  font-family: "Northbank Forward" !important;
+  color: #fff;
+  font-size: 34px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  /* مسافة بين الحقول */
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* تأثير عند الوقوف على الحقل */
+.input-group input:focus {
+  border-color: #db0007;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 10px rgba(219, 0, 7, 0.2);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  background-color: #db0007 !important;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-family: "Northbank Forward" !important;
+  font-size: 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: 0.4s ease;
+}
+
+.login-btn:hover {
+  background-color: #ff1a21 !important;
+  box-shadow: 0 8px 20px rgba(219, 0, 7, 0.4);
+}
+
+.switch-link {
+  margin-top: 20px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.switch-link a {
+  color: #db0007;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.alert-msg {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.msg-success {
+  background: rgba(40, 167, 69, 0.2);
+  color: #28a745;
+  border: 1px solid #28a745;
+  font-family: "Northbank Forward" !important;
+}
+
+.msg-error {
+  background: rgba(220, 53, 69, 0.2);
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  font-family: "Northbank Forward" !important;
+}
+
+.alert {
+  padding: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.alert-error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.alert-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+/* --- Media Queries لصفحات Login & Signup --- */
+
+@media (max-width: 500px) {
+  body {
+    /* تغيير الهيد من 100vh ليكون مرن لو الحقول زادت */
+    height: auto;
+    min-height: 100vh;
+    padding: 40px 15px; /* مساحة أمان فوق وتحت */
+    align-items: flex-start; /* يبدأ من الأعلى لسهولة السكرول */
+  }
+
+  .login-container {
+    width: 100%;
+    max-width: 100%; /* استغلال عرض الموبايل بالكامل */
+    padding: 30px 20px;
+    border-radius: 15px;
+  }
+
+  .login-container h2 {
+    font-size: 28px; /* تصغير العنوان ليتناسب مع الموبايل */
+    margin-bottom: 20px;
+  }
+
+  .input-group input {
+    padding: 12px;
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .login-btn {
+    padding: 14px;
+    font-size: 18px;
+  }
+
+  .switch-link {
+    font-size: 13px;
+  }
+}
+
+/* حل مشكلة الموبايلات الصغيرة جداً أو وضعية العرض (Landscape) */
+@media (max-height: 700px) {
+  body {
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+}

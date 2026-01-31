@@ -1,0 +1,178 @@
+@font-face {
+  font-family: "Northbank Forward";
+  src: url("fonts/NorthbankForward-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Categories Section */
+.category-section {
+  background: linear-gradient(180deg, #4a0306 0%, #111111 100%) !important;
+  padding: 25px 0;
+  width: 100%;
+}
+
+.title {
+  text-align: center;
+  margin: 20px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 48px;
+  font-family: "Northbank Forward";
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* السماح بالنزول لسطر جديد */
+  width: 95%;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  flex: 0 0 450px;
+  height: 750px !important;
+  border-radius: 20px;
+  overflow: hidden;
+  border: none !important;
+  background-color: transparent !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 60px 20px !important;
+  background-size: cover !important;
+  background-position: center !important;
+  transition: transform 0.4s ease;
+}
+
+/* .cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 95%;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  flex: 0 0 450px;
+  height: 750px !important;
+  border-radius: 20px;
+  overflow: hidden;
+  border: none !important;
+  background-color: transparent !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 60px 20px !important;
+  background-size: cover !important;
+  background-position: center !important;
+  transition: transform 0.4s ease;
+} */
+
+.card.official-kit {
+  background-image: linear-gradient(
+      to bottom,
+      transparent 20%,
+      rgba(74, 3, 6, 0.95)
+    ),
+    url("../images/cat-kit.jfif") !important;
+}
+.card.training-wear {
+  background-image: linear-gradient(
+      to bottom,
+      transparent 20%,
+      rgba(0, 33, 73, 0.95)
+    ),
+    url("../images/cat-training.webp") !important;
+}
+.card.accessories {
+  background-image: linear-gradient(
+      to bottom,
+      transparent 20%,
+      rgba(0, 0, 0, 0.95)
+    ),
+    url("../images/cat-acc.jpg") !important;
+}
+
+.card-title {
+  font-family: "Oswald", sans-serif;
+  color: #ffffff !important;
+  font-size: 45px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.btn-primary {
+  background-color: #fff !important;
+  color: #000 !important;
+  padding: 15px 45px;
+  border-radius: 5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0 auto;
+  border: none !important;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #db0007 !important;
+  color: #fff !important;
+}
+/* --- تصحيح كود الـ Categories بالكامل --- */
+
+@media (max-width: 1100px) {
+  .cards {
+    flex-wrap: wrap; /* السماح للكروت بالنزول لسطر جديد بدل الخروج عن الشاشة */
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    flex: 0 0 45%; /* كارتين في كل سطر في التابلت */
+    height: 600px !important; /* تقليل الارتفاع الضخم */
+    padding: 40px 15px !important;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex: 0 0 90%; /* كارت واحد في كل سطر في الموبايل */
+    height: 700px !important; /* ارتفاع مناسب جداً للموبايل */
+  }
+
+  .card-title {
+    font-size: 30px; /* تصغير الخط ليتناسب مع عرض الموبايل */
+  }
+
+  .btn-primary {
+    padding: 12px 30px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+  }
+
+  .card {
+    height: 400px !important; /* تقليل الارتفاع أكثر للموبايلات الصغيرة جداً */
+  }
+
+  .card-title {
+    font-size: 24px;
+  }
+}
