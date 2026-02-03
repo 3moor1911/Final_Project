@@ -1,30 +1,3 @@
-<?php
-include '../config.php';
-if ($_SERVER['REQUEST_METHOD'] === 'GET') {
-
-    $id = $_GET['id'];
-    // $name = $_GET['name'];
-    // $price = $_GET['price'];
-    // $image = $_GET['image'];
-
-    $sql = "SELECT * FROM products WHERE id= '$id'";
-    $result = mysqli_query($conn, $sql);
-
-    if (mysqli_num_rows($result) > 0) {
-        $sData = mysqli_fetch_assoc($result);
-    }
-}
-
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-
-    $uId = $_POST['update-id'];
-    $name = $_POST['name'];
-    $price = $_POST['price'];
-    // $image = $_POST['n-image'];
-
-    $uSql = "UPDATE `products` SET `name`='$name',`price`='$price',`image`='$image' WHERE id ='$uId'";
-    $result = mysqli_query($conn, $uSql);
-}
 
 
 
